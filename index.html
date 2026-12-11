@@ -6,6 +6,16 @@
   <meta name="description" content="Ópticas H&H — Lentes ópticos y de sol de lujo. Examen visual gratuito. Atención personalizada en Santiago, Chile.">
   <meta name="theme-color" content="#0B0F19">
   <title>Ópticas H&H | Visión & Estilo</title>
+  <link rel="canonical" href="https://jorgeandresolivalabra-del.github.io/hyh/">
+  <meta property="og:title" content="Ópticas H&H | Visión & Estilo">
+  <meta property="og:description" content="Lentes ópticos y de sol de lujo. Examen visual gratuito y atención personalizada en Santiago, Chile.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jorgeandresolivalabra-del.github.io/hyh/">
+  <meta property="og:image" content="https://jorgeandresolivalabra-del.github.io/hyh/activos/FOTOSFINALES/img55.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ópticas H&H | Visión & Estilo">
+  <meta name="twitter:description" content="Lentes ópticos y de sol de lujo en Santiago, Chile.">
+  <meta name="twitter:image" content="https://jorgeandresolivalabra-del.github.io/hyh/activos/FOTOSFINALES/img55.png">
 
   <!-- Favicon from local logo (ruta corregida) -->
   <link rel="icon" type="image/jpeg" href="activos/FOTOSFINALES/img10.jpeg">
@@ -1257,6 +1267,9 @@
     .step-pip.active { background: var(--gold); }
     /* service cards */
     .svc-card {
+       width: 100%;
+       text-align: left;
+       font: inherit;
       border: 1px solid var(--gray-lt);
       border-radius: var(--r-md);
       padding: 1rem 1.25rem;
@@ -1470,7 +1483,7 @@
 <header class="hdr at-top" id="hdr">
   <div class="hdr-inner">
     <a href="/" class="logo" aria-label="Ópticas H&H — inicio">
-      <img src="activos/FOTOSFINALES/img10.jpeg" alt="Logo Ópticas H&H" class="logo-img">
+      <img src="activos/FOTOSFINALES/img10.jpeg" alt="Logo Ópticas H&H" class="logo-img" width="1280" height="1280" decoding="async">
       <span class="logo-text">Ópticas <span>H&H</span></span>
     </a>
 
@@ -1509,7 +1522,8 @@
 ═══════════════════════════════════════ -->
 <section class="hero" id="inicio" aria-label="Portada principal">
 
-  <video class="hero-video" autoplay muted loop playsinline preload="auto"
+  <video class="hero-video" autoplay muted loop playsinline preload="metadata"
+         poster="activos/FOTOSFINALES/img55.png"
          aria-hidden="true">
     <source src="activos/FOTOSFINALES/video4.mp4" type="video/mp4">
   </video>
@@ -1591,7 +1605,7 @@
 <main id="coleccion">
 
   <!-- SECCIÓN 1 — Niños | Texto izq / Imagen der -->
-  <article class="alt-section dark kids-horizontal">
+  <article class="alt-section dark kids-horizontal" id="coleccion-kids">
     <div class="alt-text">
       <div class="eyebrow reveal delay-1">Colección Kids</div>
       <h2 class="alt-h reveal delay-2">
@@ -1611,17 +1625,17 @@
       <div class="img-num" aria-hidden="true">01</div>
       <img src="activos/FOTOSFINALES/img55.png"
            alt="Niños usando monturas ópticas de colores, sonriendo"
-           loading="lazy">
+           width="1672" height="940" loading="lazy" decoding="async">
     </div>
   </article>
 
   <!-- SECCIÓN 2 — Pareja | Imagen izq / Texto der -->
-  <article class="alt-section white editorial-layout">
+  <article class="alt-section white editorial-layout" id="coleccion-parejas">
     <div class="alt-img reveal-left">
       <div class="img-num" aria-hidden="true">02</div>
       <img src="activos/FOTOSFINALES/img77.png"
            alt="Pareja usando lentes de sol elegantes, sonriendo al exterior"
-           loading="lazy">
+           width="1672" height="941" loading="lazy" decoding="async">
     </div>
     <div class="alt-text">
       <div class="eyebrow reveal delay-1">Colección Parejas</div>
@@ -1641,7 +1655,7 @@
   </article>
 
   <!-- SECCIÓN 3 — Hombre | Texto izq / Imagen der -->
-  <article class="alt-section dark">
+  <article class="alt-section dark" id="coleccion-masculina">
     <div class="alt-text">
       <div class="eyebrow reveal delay-1">Colección Masculina</div>
       <h2 class="alt-h reveal delay-2">
@@ -1661,19 +1675,17 @@
       <div class="img-num" aria-hidden="true">03</div>
       <img src="activos/FOTOSFINALES/img22.png"
            alt="Hombre con montura óptica de diseño sofisticado, pose segura"
-           loading="lazy"
-           onerror="this.src='activos/FOTOSFINALES/img8.jpeg'">
+           width="1672" height="941" loading="lazy" decoding="async">
     </div>
   </article>
 
   <!-- SECCIÓN 4 — Mujer (img20) | Imagen izq / Texto der -->
-  <article class="alt-section light editorial-layout">
+  <article class="alt-section light editorial-layout" id="coleccion-femenina">
     <div class="alt-img reveal-left">
       <div class="img-num" aria-hidden="true">04</div>
       <img src="activos/FOTOSFINALES/img20.png"
            alt="Mujer joven con lentes de sol elegantes, look sofisticado"
-           loading="lazy"
-           onerror="this.src='activos/FOTOSFINALES/img9.jpeg'">
+           width="1672" height="940" loading="lazy" decoding="async">
     </div>
     <div class="alt-text">
       <div class="eyebrow reveal delay-1">Colección Femenina</div>
@@ -1693,7 +1705,7 @@
   </article>
 
   <!-- SECCIÓN 5 — Mujer (img11) | Texto izq / Imagen der -->
-  <article class="alt-section black">
+  <article class="alt-section black" id="experiencia-premium">
     <div class="alt-text">
       <div class="eyebrow reveal delay-1">Experiencia Premium</div>
       <h2 class="alt-h reveal delay-2">
@@ -1713,8 +1725,7 @@
       <div class="img-num" aria-hidden="true">05</div>
       <img src="activos/FOTOSFINALES/img99.png"
            alt="Mujer elegante con lentes de sol de diseño premium, pose editorial"
-           loading="lazy"
-           onerror="this.src='activos/FOTOSFINALES/img11.jpeg'">
+           width="1672" height="940" loading="lazy" decoding="async">
     </div>
   </article>
 
@@ -1893,10 +1904,7 @@
           y atención personalizada desde 2010 en Santiago de Chile.
         </p>
         <div class="socials">
-          <a href="#" class="soc" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="#" class="soc" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-          <a href="#" class="soc" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
-          <a href="https://wa.me/56912345678" class="soc" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://wa.me/56912345678" class="soc" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
         </div>
       </div>
 
@@ -1904,21 +1912,21 @@
       <div>
         <h4 class="foot-h">Servicios</h4>
         <ul class="foot-links">
-          <li><a href="#">Lentes Ópticos</a></li>
-          <li><a href="#">Lentes de Sol</a></li>
-          <li><a href="#">Colección Kids</a></li>
-          <li><a href="#">Lentes de Contacto</a></li>
-          <li><a href="#">Examen Visual</a></li>
+          <li><a href="#coleccion-masculina">Lentes Ópticos</a></li>
+          <li><a href="#coleccion-parejas">Lentes de Sol</a></li>
+          <li><a href="#coleccion-kids">Colección Kids</a></li>
+          <li><a href="#experiencia-premium">Lentes de Contacto</a></li>
+          <li><a href="#experiencia-premium">Examen Visual</a></li>
         </ul>
       </div>
       <div>
         <h4 class="foot-h">Información</h4>
         <ul class="foot-links">
           <li><a href="#faq">Preguntas Frecuentes</a></li>
-          <li><a href="#">Envíos y Devoluciones</a></li>
-          <li><a href="#">Convenios Isapre</a></li>
-          <li><a href="#">Términos y Condiciones</a></li>
-          <li><a href="#">Política de Privacidad</a></li>
+          <li><a href="#contacto">Envíos y Devoluciones</a></li>
+          <li><a href="#nosotros">Convenios Isapre</a></li>
+          <li><a href="#contacto">Términos y Condiciones</a></li>
+          <li><a href="#contacto">Política de Privacidad</a></li>
         </ul>
       </div>
 
@@ -1937,7 +1945,7 @@
 
     <div class="foot-bottom">
       <span>© 2025 Ópticas H&H — Todos los derechos reservados</span>
-      <span><a href="#">Términos</a> &nbsp;·&nbsp; <a href="#">Privacidad</a> &nbsp;·&nbsp; <a href="#">Cookies</a></span>
+      <span><a href="#contacto">Contacto</a> &nbsp;·&nbsp; <a href="#faq">Preguntas</a></span>
     </div>
   </div>
 </footer>
@@ -1956,13 +1964,13 @@
      APPOINTMENT MODAL
 ═══════════════════════════════════════ -->
 <div class="modal-bg" id="modal-bg" role="presentation"></div>
-<div class="modal-box" id="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+<div class="modal-box" id="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
   <div class="modal-head">
     <div>
       <h3 id="modal-title">Agendar Examen Visual</h3>
       <p>Completa los datos y nos ponemos en contacto</p>
     </div>
-    <button class="modal-x" id="modal-close" aria-label="Cerrar">✕</button>
+    <button type="button" class="modal-x" id="modal-close" aria-label="Cerrar">✕</button>
   </div>
   <div class="modal-body">
 
@@ -1975,18 +1983,18 @@
 
     <!-- Step 1: Service -->
     <div class="modal-step active" id="ms-1">
-      <div class="svc-card sel" data-svc="Examen Visual Completo (Gratis)">
+      <button type="button" class="svc-card sel" data-svc="Examen Visual Completo (Gratis)" aria-pressed="true">
         <div><h4>Examen Visual Completo</h4><p>Evaluación preventiva con tecnólogos · 30 min</p></div>
         <span class="svc-price">Gratis</span>
-      </div>
-      <div class="svc-card" data-svc="Consulta de Contactología ($15.000)">
+      </button>
+      <button type="button" class="svc-card" data-svc="Consulta de Contactología ($15.000)" aria-pressed="false">
         <div><h4>Consulta de Contactología</h4><p>Adaptación de lentes de contacto · 45 min</p></div>
         <span class="svc-price">$15.000</span>
-      </div>
-      <div class="svc-card" data-svc="Ajuste y Mantenimiento ($5.000)">
+      </button>
+      <button type="button" class="svc-card" data-svc="Ajuste y Mantenimiento ($5.000)" aria-pressed="false">
         <div><h4>Ajuste y Mantenimiento</h4><p>Alineación y limpieza de armazón · 15 min</p></div>
         <span class="svc-price">$5.000</span>
-      </div>
+      </button>
     </div>
 
     <!-- Step 2: Date & Time -->
@@ -1998,13 +2006,13 @@
       <div class="form-grp">
         <label>Horario disponible</label>
         <div class="time-grid">
-          <button type="button" class="tslot" data-t="10:00">10:00</button>
-          <button type="button" class="tslot" data-t="11:00">11:00</button>
-          <button type="button" class="tslot" data-t="12:00">12:00</button>
-          <button type="button" class="tslot" data-t="15:00">15:00</button>
-          <button type="button" class="tslot" data-t="16:00">16:00</button>
-          <button type="button" class="tslot" data-t="17:00">17:00</button>
-          <button type="button" class="tslot" data-t="18:00">18:00</button>
+          <button type="button" class="tslot" data-t="10:00" aria-pressed="false">10:00</button>
+          <button type="button" class="tslot" data-t="11:00" aria-pressed="false">11:00</button>
+          <button type="button" class="tslot" data-t="12:00" aria-pressed="false">12:00</button>
+          <button type="button" class="tslot" data-t="15:00" aria-pressed="false">15:00</button>
+          <button type="button" class="tslot" data-t="16:00" aria-pressed="false">16:00</button>
+          <button type="button" class="tslot" data-t="17:00" aria-pressed="false">17:00</button>
+          <button type="button" class="tslot" data-t="18:00" aria-pressed="false">18:00</button>
         </div>
       </div>
     </div>
@@ -2013,15 +2021,15 @@
     <div class="modal-step" id="ms-3">
       <div class="form-grp">
         <label for="p-name">Nombre completo</label>
-        <input type="text" id="p-name" class="form-inp" placeholder="Ej. María González">
+        <input type="text" id="p-name" class="form-inp" placeholder="Ej. María González" autocomplete="name">
       </div>
       <div class="form-grp">
         <label for="p-email">Correo electrónico</label>
-        <input type="email" id="p-email" class="form-inp" placeholder="Ej. maria@gmail.com">
+        <input type="email" id="p-email" class="form-inp" placeholder="Ej. maria@gmail.com" autocomplete="email">
       </div>
       <div class="form-grp">
         <label for="p-phone">Celular</label>
-        <input type="tel" id="p-phone" class="form-inp" placeholder="+56 9 1234 5678">
+        <input type="tel" id="p-phone" class="form-inp" placeholder="+56 9 1234 5678" autocomplete="tel">
       </div>
     </div>
 
@@ -2191,7 +2199,6 @@
   });
 
   /* ── MODAL ── */
-  console.log('[Modal] Inicializando modal de agendamiento');
   const modalBg   = document.getElementById('modal-bg');
   const modalBox  = document.getElementById('modal-box');
   const modalClose = document.getElementById('modal-close');
@@ -2214,25 +2221,51 @@
   let step = 0;
   let selSvc  = 'Examen Visual Completo (Gratis)';
   let selTime = '';
+  let lastModalTrigger = null;
 
   function openModal() {
+    lastModalTrigger = document.activeElement;
     resetModal();
     modalBg.classList.add('show');
     modalBox.classList.add('show');
     document.body.style.overflow = 'hidden';
-    modalBox.focus && modalBox.focus();
+    modalClose.focus();
   }
   function closeModal() {
     modalBg.classList.remove('show');
     modalBox.classList.remove('show');
     document.body.style.overflow = '';
+    if (lastModalTrigger && typeof lastModalTrigger.focus === 'function') {
+      lastModalTrigger.focus();
+    }
   }
 
   document.querySelectorAll('.open-modal').forEach(b => b.addEventListener('click', openModal));
   modalClose.addEventListener('click', closeModal);
   modalBg.addEventListener('click', closeModal);
   successClose.addEventListener('click', closeModal);
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+  document.addEventListener('keydown', e => {
+    if (!modalBox.classList.contains('show')) return;
+    if (e.key === 'Escape') {
+      closeModal();
+      return;
+    }
+    if (e.key !== 'Tab') return;
+
+    const focusable = modalBox.querySelectorAll(
+      'button:not([disabled]), input:not([disabled]), [href], [tabindex]:not([tabindex="-1"])'
+    );
+    if (!focusable.length) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  });
 
   function gotoStep(n) {
     step = n;
@@ -2246,8 +2279,14 @@
   function resetModal() {
     selSvc = 'Examen Visual Completo (Gratis)';
     selTime = '';
-    document.querySelectorAll('.svc-card').forEach((c, i) => c.classList.toggle('sel', i === 0));
-    document.querySelectorAll('.tslot').forEach(b => b.classList.remove('sel'));
+    document.querySelectorAll('.svc-card').forEach((c, i) => {
+      c.classList.toggle('sel', i === 0);
+      c.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
+    });
+    document.querySelectorAll('.tslot').forEach(b => {
+      b.classList.remove('sel');
+      b.setAttribute('aria-pressed', 'false');
+    });
     ['p-name', 'p-email', 'p-phone'].forEach(id => { document.getElementById(id).value = ''; });
     const today = new Date().toISOString().split('T')[0];
     document.getElementById('book-date').min = today;
@@ -2258,16 +2297,24 @@
 
   document.querySelectorAll('.svc-card').forEach(card => {
     card.addEventListener('click', function () {
-      document.querySelectorAll('.svc-card').forEach(c => c.classList.remove('sel'));
+      document.querySelectorAll('.svc-card').forEach(c => {
+        c.classList.remove('sel');
+        c.setAttribute('aria-pressed', 'false');
+      });
       this.classList.add('sel');
+      this.setAttribute('aria-pressed', 'true');
       selSvc = this.dataset.svc;
     });
   });
 
   document.querySelectorAll('.tslot').forEach(btn => {
     btn.addEventListener('click', function () {
-      document.querySelectorAll('.tslot').forEach(b => b.classList.remove('sel'));
+      document.querySelectorAll('.tslot').forEach(b => {
+        b.classList.remove('sel');
+        b.setAttribute('aria-pressed', 'false');
+      });
       this.classList.add('sel');
+      this.setAttribute('aria-pressed', 'true');
       selTime = this.dataset.t;
     });
   });
@@ -2288,6 +2335,10 @@
       const e = document.getElementById('p-email').value.trim();
       const p = document.getElementById('p-phone').value.trim();
       if (!n || !e || !p) { alert('Por favor completa todos los campos.'); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)) {
+        alert('Por favor ingresa un correo electrónico válido.');
+        return;
+      }
 
       const rawDate = document.getElementById('book-date').value;
       const dateObj = new Date(rawDate + 'T12:00');
@@ -2305,7 +2356,7 @@
         submittedAt: new Date().toISOString()
       };
 
-      submitToWebhook(bookingData, fmtDate);
+      submitBookingRequest(bookingData, fmtDate);
       return;
     }
     if (step < 3) gotoStep(step + 1);
@@ -2313,24 +2364,23 @@
 
   btnBack.addEventListener('click', () => { if (step > 0) gotoStep(step - 1); });
 
-  async function submitToWebhook(bookingData, fmtDate) {
-    const webhookUrl = 'https://cloud.activepieces.com/api/v1/webhooks/1VM3zoReCxtK9Ft8QLDiO';
-    try {
-      const response = await fetch(webhookUrl, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(bookingData)
-      });
-      if (response.ok) {
-        document.getElementById('success-msg').innerHTML =
-          `Tu cita para <strong>${bookingData.service}</strong> fue confirmada para el <strong>${fmtDate}</strong> a las <strong>${bookingData.time} hrs</strong>. Hemos enviado los detalles a <strong>${bookingData.patientEmail}</strong>.`;
-        gotoStep(3);
-      } else {
-        alert('Hubo un error al confirmar tu cita. Por favor intenta nuevamente o contáctanos directamente.');
-      }
-    } catch (error) {
-      alert('Hubo un error al confirmar tu cita. Por favor intenta nuevamente o contáctanos directamente.');
-    }
+  function submitBookingRequest(bookingData, fmtDate) {
+    const message = [
+      'Hola, quiero agendar un examen visual.',
+      `Servicio: ${bookingData.service}`,
+      `Fecha: ${fmtDate}`,
+      `Hora: ${bookingData.time} hrs`,
+      `Nombre: ${bookingData.patientName}`,
+      `Correo: ${bookingData.patientEmail}`,
+      `Celular: ${bookingData.patientPhone}`
+    ].join('\n');
+
+    document.getElementById('success-msg').textContent =
+      `Tu solicitud quedó preparada para el ${fmtDate} a las ${bookingData.time} hrs. Envíala por WhatsApp para confirmar disponibilidad.`;
+    gotoStep(3);
+
+    const whatsappUrl = `https://wa.me/56912345678?text=${encodeURIComponent(message)}`;
+    window.open(whatsappUrl, '_blank', 'noopener');
   }
 
 })();
